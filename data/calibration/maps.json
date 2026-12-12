@@ -1,0 +1,48 @@
+{
+  "ascent": {
+    "display_name": "Ascent",
+    "x_multiplier": 0.00007,
+    "y_multiplier": -0.00007,
+    "x_scalar_to_add": 0.813895,
+    "y_scalar_to_add": 0.573242,
+    "callouts": [
+      { "name": "A-Main", "x": 0.72, "y": 0.62, "radius": 0.11 },
+      { "name": "A-Site", "x": 0.74, "y": 0.36, "radius": 0.12 },
+      { "name": "A-Tree", "x": 0.61, "y": 0.42, "radius": 0.09 },
+      { "name": "Mid-Top", "x": 0.50, "y": 0.55, "radius": 0.11 },
+      { "name": "Mid-Market", "x": 0.37, "y": 0.41, "radius": 0.10 },
+      { "name": "B-Main", "x": 0.25, "y": 0.60, "radius": 0.11 },
+      { "name": "B-Site", "x": 0.22, "y": 0.34, "radius": 0.12 }
+    ]
+  },
+  "bind": {
+    "display_name": "Bind",
+    "x_multiplier": 0.000059,
+    "y_multiplier": -0.000059,
+    "x_scalar_to_add": 0.576941,
+    "y_scalar_to_add": 0.967566,
+    "callouts": [
+      { "name": "A-Short", "x": 0.66, "y": 0.56, "radius": 0.11 },
+      { "name": "A-Showers", "x": 0.82, "y": 0.52, "radius": 0.10 },
+      { "name": "A-Site", "x": 0.72, "y": 0.36, "radius": 0.12 },
+      { "name": "B-Hookah", "x": 0.38, "y": 0.52, "radius": 0.10 },
+      { "name": "B-Long", "x": 0.20, "y": 0.58, "radius": 0.11 },
+      { "name": "B-Site", "x": 0.26, "y": 0.32, "radius": 0.12 }
+    ]
+  },
+  "haven": {
+    "display_name": "Haven",
+    "x_multiplier": 0.000075,
+    "y_multiplier": -0.000075,
+    "x_scalar_to_add": 1.09345,
+    "y_scalar_to_add": 0.642728,
+    "callouts": [
+      { "name": "A-Long", "x": 0.78, "y": 0.62, "radius": 0.11 },
+      { "name": "A-Site", "x": 0.76, "y": 0.35, "radius": 0.12 },
+      { "name": "B-Site", "x": 0.50, "y": 0.38, "radius": 0.11 },
+      { "name": "Garage", "x": 0.34, "y": 0.48, "radius": 0.10 },
+      { "name": "C-Long", "x": 0.20, "y": 0.62, "radius": 0.11 },
+      { "name": "C-Site", "x": 0.22, "y": 0.34, "radius": 0.12 }
+    ]
+  }
+}

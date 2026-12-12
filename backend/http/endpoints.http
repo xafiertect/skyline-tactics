@@ -1,0 +1,37 @@
+### Skyline Tactics API Verification Suite (PyCharm HTTP Client)
+
+### 1. Health Check
+GET http://localhost:8000/health
+
+### 2. Fetch Global Filter Metadata
+GET http://localhost:8000/api/v1/meta/filters
+
+### 3. Fetch Utility Gap Alerts
+GET http://localhost:8000/api/v1/utility/insights?team_id=cloud9&map_name=ascent&side=Defense
+
+### 4. Predictive OP Alert (Glass Cannon Scenario)
+POST http://localhost:8000/api/v1/operator/predict
+Content-Type: application/json
+
+{
+  "player_credits": 5100,
+  "team_avg_credits": 4400,
+  "loss_bonus_tier": 1,
+  "round_number": 7,
+  "score_diff": -1,
+  "side": "Defense",
+  "map_name": "ascent",
+  "survived_with_op_prev_round": false,
+  "player_historical_op_rate": 0.42
+}
+
+### 5. Generate Auto Pre-Match Brief
+POST http://localhost:8000/api/v1/brief/generate
+Content-Type: application/json
+
+{
+  "team_id": "cloud9",
+  "map_name": "ascent",
+  "side": "Defense",
+  "buy_type": "Full Buy"
+}
